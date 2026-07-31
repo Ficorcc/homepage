@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>荒野菲克</title>
+    <meta name="description" content="个人信息、memos、网站链接" />
+    <link rel="icon" href="./assets/ficor.png" type="image/png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css?v=20260529b" />
+  </head>
+  <body>
+    <main class="profile-shell">
+      <section class="profile-hero" aria-labelledby="about-title">
+        <div class="identity-panel">
+          <a href="./" aria-label="返回入口页">
+            <img class="avatar" src="./assets/ficor.png" alt="个人头像" />
+          </a>
+          <h1 class="identity-name" data-profile-name>荒野菲克</h1>
+          <nav class="social-row compact" data-social-links aria-label="社交网络"></nav>
+        </div>
+        <div class="intro-panel">
+          <p class="eyebrow">个人信息</p>
+          <h2 id="about-title" class="visually-hidden">个人简介</h2>
+          <p data-profile-bio>
+            这里是一段个人简介。你可以在 config.js 里替换成自己的介绍、技术栈、作品方向或生活片段。
+          </p>
+        </div>
+      </section>
+
+      <section class="section-band jump-section" aria-labelledby="memos-title" data-jump-section="memos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">memos</p>
+          </div>
+        </div>
+        <div class="memos-list" data-memos-list>
+          <article class="memo-card skeleton"></article>
+          <article class="memo-card skeleton"></article>
+        </div>
+      </section>
+
+      <section class="section-band links-section" aria-labelledby="links-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">links</p>
+          </div>
+        </div>
+        <div class="site-grid" data-site-grid tabindex="0" aria-label="网站链接列表，滚轮可翻页"></div>
+        <div class="link-dots" data-links-dots aria-label="网站链接分页"></div>
+      </section>
+
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <p>© <span class="title-hint" title="建站时间：2008年10月07日">2008-2026</span> <a href="https://ficor.net" target="_blank" rel="noopener">Ficor</a>. All rights reserved.</p>
+        <p class="site-age-inline"><span id="site-age"></span></p>
+      </div>
+      <div class="footer-center">
+        <div id="decade-commitment"></div>
+      </div>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换日夜模式">
+        日间模式
+      </button>
+    </footer>
+
+    <script src="./config.js?v=20260801b"></script>
+    <script src="./app.js?v=20260801b"></script>
+  </body>
+</html>

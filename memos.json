@@ -1,0 +1,49 @@
+{
+  "memos": [
+    {
+      "name": "memos/VBHmJJaBLR4ii9526RG6Cc",
+      "state": "NORMAL",
+      "creator": "users/ficor",
+      "createTime": "2026-06-25T23:07:10Z",
+      "updateTime": "2026-06-25T23:07:10Z",
+      "content": "人生就像火锅，想吃什么都得自己下，别人夹的不一定是你爱的",
+      "visibility": "PUBLIC",
+      "tags": [],
+      "pinned": false,
+      "attachments": [],
+      "relations": [],
+      "reactions": [],
+      "property": {
+        "hasLink": false,
+        "hasTaskList": false,
+        "hasCode": false,
+        "hasIncompleteTasks": false,
+        "title": ""
+      },
+      "snippet": "人生就像火锅，想吃什么都得自己下，别人夹的不一定是你爱的"
+    },
+    {
+      "name": "memos/aeLoCgsmEiNCxFnUovMwji",
+      "state": "NORMAL",
+      "creator": "users/ficor",
+      "createTime": "2026-06-20T22:41:23Z",
+      "updateTime": "2026-06-20T22:41:23Z",
+      "content": "分分类看着清爽，不管是文件、桌面图标还是日子",
+      "visibility": "PUBLIC",
+      "tags": [],
+      "pinned": false,
+      "attachments": [],
+      "relations": [],
+      "reactions": [],
+      "property": {
+        "hasLink": false,
+        "hasTaskList": false,
+        "hasCode": false,
+        "hasIncompleteTasks": false,
+        "title": ""
+      },
+      "snippet": "分分类看着清爽，不管是文件、桌面图标还是日子"
+    }
+  ],
+  "nextPageToken": "CAIQAg=="
+}
